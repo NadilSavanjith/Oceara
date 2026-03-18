@@ -1,0 +1,227 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+/* Imports the 'Roboto' font from Google Fonts with two font weights (400 and 700) */
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}   
+/* Resets default margin and padding for all elements and applies the 'Roboto' font */
+
+body{
+  background-color: rgb(224, 245, 250);
+}
+/* Sets the background color of the webpage */
+
+nav{
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 1000;
+}
+/* Fixes the navigation bar at the top, sets full width, white background, and ensures it stays above other elements */
+
+header ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: end;
+    flex-wrap: wrap;
+    align-items: center;
+}
+/* Styles the navigation list: removes bullets, aligns items to the right, allows wrapping, and centers items vertically */
+
+header li{
+    padding: 10px 15px;
+    margin: 0 5px;
+}
+/* Adds spacing inside and between navigation list items */
+
+header li:first-child{
+    margin-right: auto;
+}
+/* Pushes the first list item (logo) to the left while keeping other items on the right */
+
+header li:hover:not(#exclude, #active){
+    box-shadow: inset 0 0 0 2px rgb(91,86,76);
+    border-radius: 17px;
+}
+/* Adds an inset shadow and rounded corners on hover for all navigation items except the excluded ones */
+
+header a{
+    text-decoration: none;
+    color: rgb(91,86,76);                
+    font-weight: bold;
+    font-size: 17px;
+}
+/* Styles navigation links with no underline, custom color, bold text, and a set font size */
+
+header a:hover{
+    color: rgb(50,78,237);
+}
+/* Changes link color when hovered */
+
+header #active{
+    color: rgb(50,78,237);
+    font-weight: bold;
+    border-bottom: 3px solid rgb(50,78,237);
+}
+/* Highlights the active page in the navigation bar */
+
+.back{
+    padding-left: 20px;
+}
+/* Adds left padding to the back button */
+
+.back a{
+    text-decoration: none;
+}
+/* Removes underline from back button link */
+
+.back img{
+    width: 20px;
+    padding: 0 10px;
+}
+/* Sets the width of the back button image and adds spacing */
+
+.back p{
+    padding-left: 5px; 
+    font-size: 20px;
+    color: black;
+}
+/* Styles the back button text */
+
+.back p:hover{
+    text-decoration: underline;
+}
+/* Underlines back button text when hovered */
+
+.contentLinks{
+    margin: 30px;
+}
+/* Adds margin around the content links section */
+
+.contentLinks a{
+    text-decoration: none;
+    font-size: 17px;
+    color: rgb(36,81,162);
+    font-weight: bold;
+}
+/* Styles links in the content section */
+
+.contentLinks a:hover{
+    color: rgb(40, 171, 181);
+}
+/* Changes color of content links on hover */
+
+.contentLinks li{
+    margin-bottom: 15px;
+}
+/* Adds spacing between content list items */
+
+.contentIntro{
+    background-image: url(images/polluted_Beach2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 15px;
+}
+/* Sets a background image for the introduction section, ensures full coverage, and applies rounded corners */
+
+.contentIntro h1{
+    color: rgb(45, 167, 186);
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 70px;
+}
+/* Styles the main heading inside the introduction section */
+
+contentIntro p{
+    color: rgb(58, 84, 153);
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 70px;
+    margin: 40px 40px;
+}
+/* Styles the paragraph inside the introduction section */
+
+.contentBlocks{
+    margin-left: 40px;
+}
+/* Adds left margin to the content blocks */
+
+.contentBlocks h2{
+    padding-top:60px;
+    padding-bottom: 30px;
+}
+/* Adds spacing around section headings inside content blocks */
+
+.blocks{
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Aligns elements inside blocks in a flexible layout and wraps them if needed */
+
+.contentBlocks p{
+    font-size: 20px;
+    width: 500px;
+    padding-right: 60px;
+    padding-bottom: 10px;
+}
+/* Styles the paragraphs inside content blocks with specific width and spacing */
+
+.contentBlocks img{
+    padding-right: 40px;
+    padding-bottom: 10px;
+    height: 230px;
+}
+/* Sets image padding and fixed height inside content blocks */
+
+.goUp{
+    text-decoration: underline;
+}
+/* Underlines the 'Go up' link */
+
+.footerGrid{
+    background-color: rgb(25, 31, 38); 
+    display: flex;            
+    margin-left:auto;
+    margin-right: auto;
+    border-bottom: 3px solid white;
+    padding: 20px 0;
+}
+/* Styles the footer: dark background, flexbox layout, centered content, white bottom border */
+
+footer ul{
+    list-style-type: none;
+}
+/* Removes bullet points from footer lists */
+
+footer a{
+    text-decoration:none;   
+    color: white;             
+}
+/* Styles footer links with no underline and white text */
+
+.copyrights{
+    display: flex;
+    color: white;
+    padding: 20px 20px 0 20px;
+}
+/* Styles the copyright section: flexbox layout, white text, and spacing */
+
+#activeFooter{
+    text-decoration: underline;
+    text-decoration-color: white;  
+}
+/* Underlines active footer links with a white underline */
+
+footer a:hover{
+    color:aqua;
+}
+/* Changes footer link color to aqua on hover */
+
+#activeFooter:hover{
+    text-decoration: underline;
+    text-decoration-color: aqua;
+}
+/* Changes active footer underline color to aqua on hover */

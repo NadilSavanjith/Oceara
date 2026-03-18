@@ -1,0 +1,60 @@
+/* Set background color */
+body {
+    background-color: lightblue;  /* Light blue background for the page */
+    font-family: 'Roboto', sans-serif;  /* Use Roboto font for a clean, modern look */
+}
+
+/* Center the heading */
+h1 {
+    text-align: center;  /* Center the heading text */
+    font-size: 28px;  /* Set font size to 28px for prominence */
+    margin-top: 20px;  /* Add space above the heading */
+    color: #333;  /* Dark grey color for contrast against background */
+}
+
+/* Profile box styling */
+.profile-box {
+    background: white;  /* Set background to white for the profile box */
+    padding: 15px;  /* Add padding inside the box */
+    border-radius: 10px;  /* Rounded corners for a smoother appearance */
+    width: 35%;  /* Set the width of the box to 35% of the page */
+    margin: auto;  /* Center the profile box horizontally */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);  /* Soft shadow around the box for depth */
+}
+
+/* Input fields styling */
+.profile-box label {
+    font-size: 14px;  /* Set font size for labels inside the profile box */
+}
+
+.profile-box input,
+.profile-box select {
+    width: 95%;  /* Set input/select width to 95% of the profile box */
+    padding: 6px;  /* Add padding inside the fields */
+    margin-bottom: 8px;  /* Add space below each field */
+    font-size: 14px;  /* Set font size for text inside fields */
+    border: 1px solid #ccc;  /* Light grey border for input/select fields */
+    border-radius: 5px;  /* Rounded corners for a softer look */
+}
+
+/* Buttons styling */
+.buttons {
+    display: flex;  /* Use flexbox to position buttons */
+    justify-content: space-between;  /* Space buttons evenly within the container */
+    margin-top: 15px;  /* Add space above the button row */
+}
+
+button {
+    background-color: #007bff;  /* Blue background for buttons */
+    color: white;  /* White text color on buttons */
+    border: none;  /* Remove the default button border */
+    padding: 10px 16px;  /* Add padding inside the button for a better click area */
+    font-size: 16px;  /* Set font size to 16px */
+    border-radius: 5px;  /* Rounded corners on buttons */
+    cursor: pointer;  /* Change the cursor to a pointer when hovering over the button */
+    transition: background 0.3s;  /* Smooth transition for background color change on hover */
+}
+
+button:hover {
+    background-color: #0056b3;  /* Darker blue background on button hover */
+}

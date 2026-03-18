@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">  <!-- Specifies the character encoding for the document -->
+        <title>Oceara - User Profile</title>  <!-- Title of the webpage displayed in the browser tab -->
+        <link rel="icon" type="image/png" href="images/dolphin.png">  <!-- Favicon for the website -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Makes the site mobile-friendly -->
+        <link rel="stylesheet" href="Global.css">  <!-- Link to global CSS file for overall styling -->
+        <link rel="stylesheet" href="profile.css">  <!-- Link to specific profile page styling -->
+
+        <!-- Google Fonts: Roboto -->
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Header with Navigation Menu -->
+        <header>
+            <nav>
+                <ul>
+                    <!-- Logo with link to HomePage -->
+                    <li id="exclude"><a href="#top"><img src="images/logo.png" alt="logo" width="90px" height="25px"></a></li>
+                <!-- Navigation links to different sections of the website -->
+                <li id="active"><a href="#top">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main Content Section -->
+        <main id="top">
+            <section>
+              <!-- Padding to stop overlap of navbar on top of content -->
+              <div style="padding-top: 90px;"></div>
+
+              <!-- Profile Container -->
+              <div class="profile-container">
+                <h1>User Profile</h1>
+                <div class="profile-box">
+                    <!-- Profile Form Fields -->
+                    <label>Enter your name:</label>
+                    <input type="text">  <!-- Text input for name -->
+                    
+                    <label>Enter your age:</label>
+                    <input type="number">  <!-- Number input for age -->
+                    
+                    <label>Select your gender:</label>
+                    <select>  <!-- Dropdown for gender selection -->
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+
+                    <label>Enter your home address:</label>
+                    <input type="text">  <!-- Text input for address -->
+                    
+                    <label>Enter your email:</label>
+                    <input type="email">  <!-- Email input with validation -->
+                    
+                    <label>Enter your contact number:</label>
+                    <input type="tel">  <!-- Telephone input for contact number -->
+                    
+                    <!-- Buttons for form actions -->
+                    <div class="buttons">
+                        <button class="back">Back</button>  <!-- Back button -->
+                        <button class="skip">Skip</button>  <!-- Skip button -->
+                        <button class="next">Next</button>  <!-- Next button -->
+                    </div>
+                </div>
+              </div>
+            </section>
+        
+        <!-- Footer Section -->
+        <footer style="padding:20px 20px; background-color: rgb(25, 31, 38);">
+            <div class="footerGrid">
+                <!-- Footer Navigation Links -->
+                <ul style="margin-right: auto;">
+                    <li id="activeFooter"> <a href="#top">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                </ul>
+
+                <!-- Additional Links in Footer -->
+                <ul style="margin:0 auto;">
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+
+                <!-- Team Information Section -->
+                <ul style="margin:0 auto;">
+                    <li><a href="">Our Team :</a></li>
+                    <li><a href="pageEditor_ST1.html">Nadil</a></li>
+                    <li><a href="pageEditor_ST2.html">Thisandu</a></li>
+                    <li><a href="pageEditor_ST3.html">Oneli</a></li>
+                    <li><a href="pageEditor_ST4.html">Ibrahim</a></li>
+                </ul>
+
+                <!-- Link to Scroll to Top -->
+                <div style="padding-top: 20px; margin-left: auto;">
+                    <a href="#top"><img src="images/logowhite.png" alt="logo" width="120" height="30"></a>
+                </div>
+            </div>
+            <div class="copyrights">
+                <!-- Copyright Information -->
+                <img src="images/copyright.png" width="20" alt="Copyright symbol">  <!-- Copyright symbol -->
+                <p>Copyrights. All rights reserved. Created and edited by <a href="url" style="text-decoration: underline;">Ibrahim</a></p>
+                <p style="margin-left: auto;">Last modified : 3/5/2025</p>
+            </div>
+        </footer>   
+        </main>
+    </body>
+</html>

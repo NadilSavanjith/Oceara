@@ -1,0 +1,59 @@
+/* Rectangle styling for the site map elements */
+.rectangle-site-map {
+    fill: #195e75;  /* Set the fill color to a dark teal shade */
+}
+
+/* Text styling for the site map */
+.text-site-map {
+    fill: wheat;  /* Set the text color to a light wheat color */
+    font-size: larger;  /* Increase the font size for better readability */
+}
+
+/* Line styling for the site map */
+.line-site-map {
+    stroke: rgb(91, 241, 80);  /* Set the line color to green */
+    stroke-width: 5;  /* Make the line width 5 pixels */
+}
+
+/* Styling for the overall site map container */
+.site-map {
+    width: 100%;  /* Make the site map span the entire width of the parent */
+    height: 800px;  /* Set the height of the site map to 800 pixels */
+}
+
+/* Footer section styling */
+footer {
+    background-color: rgb(25, 31, 38);  /* Set the background color to dark grey */
+    padding: 20px;  /* Add 20px padding around the footer */
+    position: relative;  /* Allow absolute positioning of copyright section inside the footer */
+}
+
+/* Layout for footer content with spacing between elements */
+.footer-content {
+    display: flex;  /* Use flexbox for layout */
+    justify-content: space-between;  /* Distribute space evenly between items */
+}
+
+/* Styling for the footer links and team columns */
+.links-column, .team-column {
+    display: flex;  /* Use flexbox for layout */
+    flex-direction: column;  /* Stack items vertically */
+    color: white;  /* Set text color to white */
+}
+
+/* Styling for the copyright section in the footer */
+.copyrights {
+    position: absolute;  /* Position the copyright section at the bottom of the footer */
+    bottom: 2px;  /* Place it 2px from the bottom */
+    left: 20px;  /* Place it 20px from the left */
+    display: flex;  /* Use flexbox for layout */
+    align-items: center;  /* Vertically center the items in the section */
+    color: white;  /* Set text color to white */
+    width: calc(100% - 40px);  /* Make the section take the full width minus the padding */
+}
+
+/* Styling for copyright text */
+.copyrights p {
+    margin-left: 10px;  /* Add 10px space between the icon and text */
+    font-size: 12px;  /* Set font size to 12px for smaller text */
+}

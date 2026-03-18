@@ -1,0 +1,86 @@
+.loader {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-block;
+    border-top: 3px solid #FFF;
+    border-right: 3px solid transparent;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    margin-bottom: 10px;
+    justify-items:center;
+    align-items: center;
+  }
+  @keyframes rotation {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  } 
+
+body {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    }
+
+.splash_screen {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.cont{
+  margin-bottom: 20px;
+  color: white;
+}
+
+.cont h1 {
+  margin: bottom 0px;
+  font-size: 6rem;
+  font-family: 'Orbitron';
+
+}
+
+#splashtext {
+  font-family: 'Exo';
+  font-size: 1.8rem;
+  margin-top: 0px;
+  margin-bottom: 250px;
+  font-weight: 500;
+}
+#members {
+  font-family: 'Lexend';
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0px;
+}
+#list{
+  font-family: 'Lexend';
+  font-size: larger;
+  font-weight: 400;
+  margin-bottom: 0px;
+}
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+img {
+  width: 500px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -25%); 
+}

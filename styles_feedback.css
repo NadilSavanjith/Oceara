@@ -1,0 +1,158 @@
+h1 { text-align: center;
+  text-decoration:#ddd ;
+  text-shadow: #0000003a;
+  color:black;
+
+
+}
+
+/* body {
+
+
+position: relative;
+overflow-y: auto;
+height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: flex-start;
+padding-top: 50px;
+}  */
+
+
+form {
+
+/* width: 40%;
+margin: 0 auto;
+padding: 20px;
+background-color: #f9f9f9;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+backdrop-filter: 90px;
+*/
+width: 65%; /* Adjust width for better readability */
+max-width: 500px; /* Prevent it from stretching too wide */
+margin: 50px auto;
+padding: 20px;
+background-color: rgba(255, 255, 255, 0.8); /* Slight transparency */
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+backdrop-filter: blur(10px);
+overflow-y: auto;
+
+}
+
+fieldset {
+border: 1px solid #ddd;
+padding: 10px;
+margin-bottom: 20px;
+background-color: rgb(183, 239, 221);
+
+}
+
+legend {
+font-size: 1.2em;
+font-weight: bold;
+}
+
+label {
+display: block;
+margin: 8px 0 4px;
+}
+
+input, select, textarea {
+width: 100%;
+padding: 8px;
+margin-bottom: 10px;
+border: 1px solid #ddd;
+border-radius: 4px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+width: auto;
+margin-right: 10px;
+}
+
+textarea {
+resize: vertical;
+}
+
+
+#char-count {
+font-size: 0.8em;
+color: rgb(128, 128, 128);
+}
+
+
+
+
+input:invalid, textarea:invalid {
+border-color: rgb(26, 15, 191);
+}
+
+input:invalid + span {
+color: red;
+}
+
+button[type="submit"] {
+background-color: #4CAF50;
+color:white;
+padding: 10px 15px;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+}
+
+button[type="submit"]:hover {
+background-color: #45a049;
+}
+
+
+
+
+
+
+
+.rating {
+display: flex;
+gap: 20px;
+}
+.rating button {
+font-size: 30px;
+background: none;
+border: none;
+cursor: pointer;
+transition: transform 0.3s ease;
+}
+.rating button:hover {
+transform: scale(1.2);
+}
+.rating button:focus {
+outline: none; 
+}
+.rating button.active {
+color: #ffcc00;
+}
+.rating button.active:hover {
+transform: scale(1.4);
+}
+
+.video-background {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+overflow: hidden;
+z-index: -1;
+}
+
+#background-video {
+position:absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+object-fit:cover; 
+transform: translate(-50%, -50%);
+}

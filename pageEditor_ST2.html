@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Oceara</title>
+        <link rel="icon" type="image/png" href="images/dolphin.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="pageEditor_ST2.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li id="exclude"><a href="#top"><img src="images/logo.png" alt="logo" width="90" height="25"></a></li>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div id="top">
+              <div style="padding-top: 90px;"></div><!--stopping the overlap made by the navbar-->
+
+              <div style="background-color: rgb(224, 245, 250)">
+                <!--Page content____________________________________________________________________-->
+                <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+                <section class="stud" id="student2">
+                    <h2>Thisandu Gunathilake, Student 2</h2>
+                </section>
+
+                <div class="container">
+                    <!-- Main content area -->
+                    <main>
+
+                        <!-- Update those first three sections for the pages you were responsible to implement -->
+
+                        <section>
+                            <h2 id="Home">Home Page</h2>
+                                <h3>Technical Description</h3>
+                                <p>
+                                    The provided code implements a modern, visually engaging webpage with a video background, using both HTML and CSS techniques effectively. The <code>&lt;header&gt;</code> tag defines the top section of the page, containing the site's navigation menu inside the <code>&lt;nav&gt;</code> tag. This navigation is organized using <code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code> tags, ensuring the content is easily navigable. The <code>&lt;main&gt;</code> tag wraps the primary content, creating a clear distinction from other sections like the header and footer, which is important for accessibility.<br><br>
+                                    The background video is embedded using the <code>&lt;video&gt;</code> tag, which is set to autoplay, muted, and loop, providing an immersive experience for users. The <code>object-fit: cover;</code> property ensures the video covers the entire screen while maintaining its aspect ratio. The <code>position: absolute;</code> and <code>transform: translate(-50%, -50%);</code> CSS properties center the video within its container.<br><br>
+                                    For the layout, the CSS uses Flexbox, with <code>display: flex;</code> applied to elements like <code>.learnMoreGrid</code>, <code>.quickToolsGrid</code>, and <code>.contentGrid</code> to create responsive and fluid designs. This approach ensures that content adjusts to different screen sizes, making the site mobile-friendly. The <code>hover</code> effect on interactive elements such as buttons and links adds interactivity, providing visual feedback when users hover over them.<br><br>
+                                    Typography plays an important role in this design. Large, bold text is used in the <code>.intro1</code> class to highlight the main message, while smaller text in <code>.intro2</code> complements it. This helps create a clear information hierarchy. Finally, elements like <code>border-radius</code> and <code>background-color</code> enhance the visual aesthetics by rounding corners and ensuring readability against the background video.<br><br>
+                                    Overall, the page combines visual appeal, functionality, and responsiveness to create an engaging user experience.
+                                    </p>                            
+                                
+                                <h3>Accessibility</h3>
+                                <p>
+                                    Accessibility is an important aspect of web design, and several techniques have been used to ensure that the page is accessible to all users, including those with disabilities.<br><br>
+                                    One of the primary accessibility features used is the <code>&lt;header&gt;</code> and <code>&lt;nav&gt;</code> tags. These elements help screen readers understand the structure of the page and allow users to navigate directly to the navigation section, making it easier for individuals using assistive technologies to understand the layout. The use of a semantic <code>&lt;header&gt;</code> tag provides clear indication that it contains the main navigation links.<br><br>
+                                    The navigation itself is structured with an unordered list (<code>&lt;ul&gt;</code>) and list items (<code>&lt;li&gt;</code>), which is a standard way to present menus in HTML. This improves both visual and screen reader navigation, as each menu item is distinctly separated and identified.<br><br>
+                                    Another important accessibility feature is the use of the <code>alt</code> attribute in the <code>&lt;img&gt;</code> tags. For instance, the images inside the navigation and other sections have <code>alt</code> attributes that describe their purpose, such as <code>alt="logo"</code> and <code>alt="down arrow"</code>. This allows screen readers to convey the meaning of the images to users who cannot see them.<br><br>
+                                    Additionally, the background video is muted by default and set to autoplay and loop, which is beneficial for users with sensory sensitivities, such as those who are sensitive to sound. The use of <code>object-fit: cover;</code> ensures the video is scaled properly across all devices, improving visual clarity without distortion.<br><br>
+                                    The text content uses clear contrast between background and text, such as white text on dark backgrounds, to improve readability for users with visual impairments. The use of large, bold fonts for headers and smaller fonts for body text ensures a clear visual hierarchy, helping screen readers and users with low vision differentiate between sections.<br><br>
+                                    Lastly, all interactive elements, like the buttons in the <code>.learnMoreGrid</code> and links in <code>.contentGrid</code>, have hover effects that not only provide visual feedback but can also be programmatically detected by screen readers to signal interaction opportunities. This is key for users navigating with keyboard or assistive technologies.<br><br>
+                                    In summary, the page implements several accessibility features, including semantic HTML elements, alt text for images, proper contrast, and interactive feedback to ensure that users with disabilities can have a positive and accessible browsing experience.
+                                    </p>
+                                    
+                                
+                                
+                                <h3><a href="validation_ST2.html#Home">Link to the validation page</a></h3>
+
+                                <h3>Link to the page</h3>
+                                    <p><a href="home.html">Home Page</a></p>
+                        </section>
+
+                        <section>
+                            <h2 id="Table">Table Page</h2>
+                                <h3>Technical Description</h3>
+                                <p>
+                                    The implementation of this page follows a structured approach using HTML and CSS to ensure both visual appeal and functional efficiency.<br><br>
+                                    
+                                    The HTML structure is organized into key sections, including a <code>&lt;header&gt;</code> for navigation, a <code>&lt;main&gt;</code> for content, and a <code>&lt;footer&gt;</code> for additional links and credits. The navigation bar utilizes a <code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code> elements, ensuring accessibility and logical organization of links. Each navigation item is wrapped inside an <code>&lt;a&gt;</code> tag, making it interactive and easy to navigate. The active page is highlighted using the <code>id="active"</code>, which provides a clear indication of the user's current location.<br><br>
+                                    
+                                    A standout feature is the background video, implemented using the <code>&lt;video&gt;</code> tag. It is set to autoplay, loop, and remain muted, ensuring a seamless user experience without unnecessary distractions. The video is styled using CSS properties like <code>position: fixed;</code>, <code>object-fit: cover;</code>, and <code>transform: translate(-50%,-50%)</code> to maintain its aspect ratio and full-screen coverage.<br><br>
+                                    
+                                    The page's main content is structured using a <code>&lt;table&gt;</code>, housed within a <code>&lt;div&gt;</code> with the class <code>.tableContainer</code>. The table follows best practices, using <code>&lt;th&gt;</code> for headers and <code>&lt;td&gt;</code> for data cells. Each country row includes images for flags, bar indicators, and boolean markers, enhancing visual clarity. To maintain consistency, images have class names such as <code>.bars</code> and <code>.boolean</code>, controlling their width and alignment. The <code>border-collapse</code> property ensures a clean, unified table structure.<br><br>
+                                    
+                                    CSS is heavily utilized to enhance aesthetics and readability. The <code>.tableContainer</code> class applies a white background, padding, and a subtle box-shadow for a polished look. Rows have a hover effect using <code>background-color: #eaf2f2;</code>, improving interactivity. The headers stand out with a blue background and bold text, ensuring clear data distinction.<br><br>
+                                    
+                                    To maintain responsiveness, the <code>meta viewport</code> tag ensures proper scaling on different devices. The <code>min-width</code> property in <code>.tableContainer</code> prevents table overflow issues, keeping data properly formatted even on smaller screens. The contrast between text and background colors ensures readability for all users, improving accessibility.<br><br>
+                                    
+                                    The footer organizes navigation links into three sections using <code>&lt;ul&gt;</code> elements, maintaining consistency with the header. The website logo is placed in the footer for branding, while the copyright section provides credits and modification details.<br><br>
+                                    
+                                    Overall, the combination of semantic HTML and structured CSS ensures the page is visually appealing, accessible, and user-friendly while maintaining an intuitive layout and effective styling choices.
+                                    </p>      
+
+                                <h3>Accessibility</h3>
+                                <p>
+                                    Accessibility is a key focus in the implementation of this page, ensuring that users with diverse needs can navigate and interact with the content effectively.<br><br>
+                                    
+                                    The navigation bar utilizes clear, descriptive <code>&lt;a&gt;</code> tags with meaningful labels, allowing screen readers to provide useful context to visually impaired users. The active page is identified with <code>id="active"</code>, which helps users understand their current location within the site. The <code>alt</code> attributes are applied to all images, including logos, flags, and graphical indicators, ensuring users relying on screen readers can understand the purpose of these visual elements.<br><br>
+                                    
+                                    The background video is handled with accessibility in mind. It is muted by default and loops without requiring user interaction, preventing audio disruptions for users with sensory sensitivities. Additionally, the <code>&lt;video&gt;</code> element includes a fallback message, ensuring that users on devices or browsers that do not support video playback can still understand the intended content.<br><br>
+                                    
+                                    The table structure follows best accessibility practices. Proper use of <code>&lt;th&gt;</code> elements ensures column headers are explicitly defined, improving readability for assistive technologies. The text within the table is structured logically, preventing confusion when navigating row-by-row. A hover effect on rows provides a visual cue, aiding users in tracking their focus.<br><br>
+                                    
+                                    Color contrast is carefully considered, using high-contrast text and background combinations to improve readability for users with low vision. The blue table headers with white text provide a distinct separation from data rows, reducing eye strain. Buttons and interactive elements have sufficient spacing and a clear visual hierarchy, making them easier to interact with.<br><br>
+                                    
+                                    The footer is structured with organized lists, making it easy to navigate using keyboard navigation or screen readers. The copyright section includes clear attribution, ensuring transparency for all users. Additionally, links to team members and editors are structured in a meaningful way, promoting clarity and accessibility.<br><br>
+                                    
+                                    Overall, the combination of semantic HTML, descriptive attributes, and visual enhancements ensures the page remains accessible, user-friendly, and inclusive for all visitors.
+                                    </p>
+                                    
+                                <h3><a href="validation_ST2.html#Table">Link to the validation page</a></h3>
+
+                                <h3>Link to the page</h3>
+                                    <p><a href="table.html">Table</a></p>
+                        </section>
+
+                        <section>
+                            <h2 id="Content">Content Page</h2>
+                                <h3>Technical Description</h3>
+                                <p>
+                                    The implementation of this page combines structured HTML and well-optimized CSS to ensure a visually appealing, functional, and user-friendly experience.<br><br>
+                                    
+                                    The layout is structured using semantic HTML elements such as <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code>. These tags enhance readability and improve accessibility by clearly defining sections of the page. The <code>&lt;nav&gt;</code> element houses the navigation bar, allowing users to easily move between pages. Inside the navigation, <code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code> elements create a well-organized menu with links.<br><br>
+                                    
+                                    The background video is implemented using the <code>&lt;video&gt;</code> tag, with attributes such as <code>autoplay</code>, <code>muted</code>, and <code>loop</code> to ensure it continuously plays without disrupting users. The CSS class <code>.video-background</code> positions it behind all content using <code>position: absolute;</code> and <code>z-index: -1;</code>, ensuring it does not interfere with interactive elements.<br><br>
+                                    
+                                    The sidebar navigation is created with a <code>div</code> element using the class <code>.sideBar</code>. It includes a structured list of internal links inside an <code>&lt;ol&gt;</code>, providing quick access to different sections. The links are styled using the <code>.contentLinks</code> class, with hover effects for better user interaction.<br><br>
+                                    
+                                    The main content is structured using <code>&lt;div&gt;</code> elements with descriptive classes. The introduction section uses <code>.contentIntro</code>, featuring a background image applied through <code>background-image</code>. The text color is set to white to ensure readability against the background.<br><br>
+                                    
+                                    Each pollution topic is organized inside an ordered list <code>&lt;ol&gt;</code>, where <code>&lt;li&gt;</code> elements represent different pollution types. These are styled with <code>.contentBlocks</code>, which uses padding and margins to ensure proper spacing. Each section consists of a <code>&lt;h2&gt;</code> heading for the title, a <code>&lt;p&gt;</code> paragraph for content, and an <code>&lt;img&gt;</code> tag to display related visuals. The <code>.blocks</code> class applies <code>display: flex;</code> to align text and images side by side, maintaining a balanced layout.<br><br>
+                                    
+                                    The "Go Up" button is implemented using a simple anchor link with the class <code>.goUp</code>. This link smoothly directs users back to the top of the page, enhancing usability.<br><br>
+                                    
+                                    The footer is structured with multiple <code>&lt;ul&gt;</code> lists to categorize important links. The <code>.footerGrid</code> class utilizes a flexbox layout to align sections properly. Copyright information is clearly presented with an accompanying logo, ensuring transparency and attribution.<br><br>
+                                    
+                                    Overall, the page effectively uses semantic HTML for clarity, CSS flexbox for responsive layout structuring, and hover effects for interactivity. The combination of a background video, structured content sections, and visual elements ensures a well-organized and engaging user experience.
+                                    </p>
+                                    
+                                
+                                <h3>Accessibility</h3>
+                                <p>
+                                    This page incorporates multiple accessibility-focused features to enhance usability for all users, including those with disabilities.<br><br>
+                                    
+                                    Firstly, semantic HTML elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> are used to structure content logically. These elements help screen readers interpret the page correctly, making navigation easier for visually impaired users.<br><br>
+                                    
+                                    The navigation menu utilizes a structured <code>&lt;ul&gt;</code> list, ensuring proper keyboard navigation. Links are clearly labeled with descriptive text, and the logo inside the navigation has an <code>alt</code> attribute to provide context to users who rely on screen readers.<br><br>
+                                    
+                                    The background video is implemented with the <code>&lt;video&gt;</code> tag and includes the <code>muted</code> attribute to prevent audio disruption. Additionally, a fallback message is included—"Your browser does not support the video tag."—ensuring content is accessible even if the video fails to load.<br><br>
+                                    
+                                    For readability, text contrast is carefully maintained, especially in the <code>.contentIntro</code> section, where white text is used against a dark background image. This prevents strain for users with visual impairments. Font sizes are also set at a comfortable reading level to enhance accessibility.<br><br>
+                                    
+                                    All images include descriptive <code>alt</code> attributes, ensuring that screen readers can describe the visuals to users who cannot see them. This applies to navigation icons, pollution-related images, and even the "Go Up" button.<br><br>
+                                    
+                                    Keyboard accessibility is addressed by providing structured navigation and an easily accessible "Go Up" link. This allows users to quickly return to the top of the page without excessive scrolling, benefiting those who rely on keyboard shortcuts.<br><br>
+                                    
+                                    The footer ensures structured access to additional resources using clearly defined links. The use of lists and descriptive link text improves navigation, making it easier for users to locate relevant information without confusion.<br><br>
+                                    
+                                    By following these accessibility practices—semantic HTML, keyboard-friendly navigation, proper text contrast, and image descriptions—this page ensures a more inclusive experience for a diverse range of users.
+                                    </p>
+                                    
+
+                                <h3><a href="validation_ST2.html#Content">Link to the validation page</a></h3>
+
+                                <h3>Link to the page</h3>
+                                    <p><a href="content_ST2.html">Content Student 2</a></p>
+                        </section>
+
+                        <section>
+                            <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                            <p>
+                                During the implementation process of the OCEARA website, several challenges arose that required thoughtful solutions.<br><br>
+                                One of the primary issues was ensuring the seamless integration of multimedia elements, particularly the background video. Videos can often cause slow loading times, especially on mobile devices or slower internet connections. To address this, I ensured that the video file was optimized for web use, keeping it under a reasonable size while still maintaining visual quality. Additionally, I implemented the `muted` and `autoplay` attributes to ensure smooth playback, without requiring user interaction, which helped maintain a clean and professional look.<br><br>
+                                Another challenge involved maintaining responsive design across various devices. By using relative units and flexbox for the layout, I was able to create a fluid, responsive design that adapts well to mobile, tablet, and desktop views. This also involved optimizing the sidebar and content sections to avoid overlap on smaller screens.<br><br>
+                                Additionally, working with external CSS files required consistent testing to ensure that styles were applied correctly across all pages. Minor inconsistencies in the styling were resolved through specific class targeting and overriding conflicting styles.<br><br>
+                                Through these challenges, I learned the importance of thorough testing, especially for performance, user experience, and responsiveness. By addressing these issues early on and iterating based on feedback, I was able to ensure that the website would function smoothly across a wide range of devices and conditions.
+                            </p>
+                            
+                        </section>
+
+                        <section>
+                            <h2 id="compliance"> Compliance</h2>
+                            <p>
+                                The web pages created for the OCEARA website are designed to be compliant with Janet regulations governing web page publication, which include ensuring accessibility, security, and proper content management.<br><br>
+                                First, accessibility is a key component of Janet's regulations, and I have made sure the website adheres to basic accessibility standards. This includes the use of alternative text for images, ensuring that all media content, such as images and videos, has descriptive alt attributes to help visually impaired users. The use of proper HTML semantic tags, such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, and <code>&lt;footer&gt;</code>, ensures that screen readers can properly interpret and navigate the content.<br><br>
+                                Additionally, I have made sure that the website is responsive and works across various devices, which is part of making the site accessible to a wider audience. The use of flexible grid layouts and media queries helps adjust the content for different screen sizes, ensuring that users can access the information in a readable format.<br><br>
+                                In terms of security, the website follows basic practices like using relative URLs for internal links to prevent errors, and ensuring that any external links are properly verified. I also made sure that the site does not collect unnecessary user data, in line with privacy regulations.<br><br>
+                                Overall, the website complies with Janet's standards by focusing on accessibility, responsiveness, and security. This helps ensure that the content is accessible to all users, including those with disabilities, and provides a safe browsing experience while adhering to regulatory guidelines.
+                            </p>                            
+                                
+                        </section>
+
+                        <section>
+                            <h2 id="ref">References</h2>
+                            <br><br>
+                                <ul class="ref">
+                                    <li>Eduwire.lk. (2024) Image of 1574122266495. Available at: <a href="https://www.eduwire.lk/wp-content/uploads/2024/04/1574122266495.jpg">https://www.eduwire.lk/wp-content/uploads/2024/04/1574122266495.jpg</a> [Accessed 9 March 2025].</li>
+                                    
+                                    <li>Ftcdn.net. (n.d.) Image of 624752768. Available at: <a href="https://t4.ftcdn.net/jpg/06/24/75/27/360_F_624752768_BstGMCSaIRoNxlnEOcXkWJAMCbNMhgfd.jpg">https://t4.ftcdn.net/jpg/06/24/75/27/360_F_624752768_BstGMCSaIRoNxlnEOcXkWJAMCbNMhgfd.jpg</a> [Accessed 9 March 2025].</li>
+                                    
+                                    <li>Sinay.ai. (2023) Photo articles. Available at: <a href="https://sinay.ai/wp-content/uploads/2023/03/Photo-articles-scaled.jpg">https://sinay.ai/wp-content/uploads/2023/03/Photo-articles-scaled.jpg</a> [Accessed 9 March 2025].</li>
+                                    
+                                    <li>Marine Conservation. (2021) Arturo Rivera Unsplash image. Available at: <a href="https://marine-conservation.org/wp-content/uploads/2021/10/arturo-rivera-0ANjak7w4IQ-unsplash-scaled-e1634079425711-1024x463.jpg">https://marine-conservation.org/wp-content/uploads/2021/10/arturo-rivera-0ANjak7w4IQ-unsplash-scaled-e1634079425711-1024x463.jpg</a> [Accessed 9 March 2025].</li>
+                                    
+                                    <li>Pixabay. (2021) Video of 83061-581386110. Available at: <a href="https://cdn.pixabay.com/video/2021/07/28/83061-581386110_medium.mp4?download">https://cdn.pixabay.com/video/2021/07/28/83061-581386110_medium.mp4?download</a> [Accessed 9 March 2025].</li>
+                                    
+                                    <li>Flaticon (n.d.) Flaticon: Free vector icons and stickers. Available at: <a href="https://www.flaticon.com/">https://www.flaticon.com/</a> [Accessed 9 March 2025].</li>
+                                    
+                                    <li>Pixabay (n.d.) Pixabay: Royalty-free images, videos, and music. Available at: <a href="https://pixabay.com/">https://pixabay.com/</a> [Accessed 9 March 2025].</li>
+                                  </ul>
+                                  
+                        </section>
+
+                        <p class="top"><a href="#top">Go top</a></p>
+                    </main>
+
+                    <!-- Sidebar area -->
+                    <aside>
+                        <h3>Core pages developed:</h3>
+
+                    <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+                        <ul class="top-level-ul">
+                            <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                            <li>Student 2</li>
+                                <ul>
+                                    <li><a href="#Home">Home page </a></li>
+                                    <li><a href="#Table">Table page</a></li>
+                                    <li><a href="#Content">Content page</a></li>
+                                </ul>
+                            <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                            <li><a href="#compliance">Compliance</a></li>
+                            <li><a href="#ref">References</a></li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+
+        </div>
+
+        <footer style="padding:20px 20px; background-color: rgb(25, 31, 38);">
+            <div class="footerGrid">
+
+                <ul style="margin-right: auto;">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                </ul>
+
+                <ul style="margin:0 auto;">
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+
+                <ul style="margin:0 auto;">
+                    <li><a href="team.html">Our Team :</a></li>
+                    <li><a href="pageEditor_ST1.html">Nadil</a></li>
+                    <li id="activeFooter"><a href="pageEditor_ST2.html">Thisandu</a></li>
+                    <li><a href="pageEditor_ST3.html">Oneli</a></li>
+                    <li><a href="pageEditor_ST4.html">Ibrahim</a></li>
+                </ul>
+
+                <div style="padding-top: 20px; margin-left: auto;"><a href="#top"><img src="images/logowhite.png" alt="logo" width="120" height="30"></a>
+                </div>
+            </div>
+
+            <div class="copyrights">
+                <img src="images/copyright.png" alt="copyright" style="width: 20px; height: 20px; padding-top: 14px;">
+                <p>Copyrignts. All rights reserved. Created and edited by <a href="pageEditor_ST2.html" style="text-decoration: underline;">Thisandu</a></p>
+                <p style="margin-left: auto;">Last modified : 09/03/2025</p>
+            </div>
+        </footer>   
+    </body>
+</html>

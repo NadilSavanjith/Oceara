@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta information and external links -->
+    <meta charset="UTF-8">
+    <title>Oceara - Sitemap</title>
+    <link rel="icon" type="image/png" href="images/dolphin.png"> <!-- Favicon for the site -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ensures responsive design -->
+    <link rel="stylesheet" href="Global.css"> <!-- Link to global CSS styles -->
+    <link rel="stylesheet" href="sitemap.css"> <!-- Link to sitemap specific CSS styles -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> <!-- Google font for styling -->
+</head>
+<body>
+    <header>
+        <!-- Navigation bar with links to other pages -->
+        <nav>
+            <ul>
+                <li id="exclude"><a href="#top"><img src="images/logo.png" alt="logo" width="90px" height="25px"></a></li>
+                <!-- Navigation links to different sections of the website -->
+                <li id="active"><a href="home.html">Home</a></li>
+                <li><a href="team.html">About</a></li> <!-- About team link -->
+                <li><a href="volunteer.html">Volunteer</a></li> <!-- Volunteer link -->
+                <li><a href="table.html">Table</a></li> <!-- Table link -->
+                <li><a href="feedback.html">Feedback</a></li> <!-- Feedback link -->
+                <li><a href="sitemap.html">Site map</a></li> <!-- Sitemap link -->
+                <li><a href="profile.html">Profile</a></li> <!-- Profile link -->
+            </ul>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section>
+            <!-- Added heading for section -->
+            <h2 style="display: none;">Site Map</h2>
+            <!-- Spacer to prevent navbar overlap with content -->
+            <div style="padding-top: 90px;"></div> 
+
+            <!-- Main content area with a background color for the sitemap -->
+            <div style="height: 1000px; background-color: rgb(206, 208, 208);">
+                <!-- SVG for the site map, linking each section -->
+                <svg class="site-map" width="100%" height="800">
+                    <!-- Link to Home page -->
+                    <a href="home.html">
+                        <rect class="rectangle-site-map" x="40%" y="110" rx="10" ry="10" width="20%" height="100"></rect> <!-- Rectangle for HOME -->
+                        <text class="text-site-map" x="50%" y="165" text-anchor="middle"> HOME </text> <!-- Text for HOME -->
+                        <line class="line-site-map" x1="50%" y1="210" x2="50%" y2="240"></line> <!-- Line to next section -->
+                    </a>
+                    <!-- Horizontal line connecting sections -->
+                    <line class="line-site-map" x1="10%" y1="240" x2="85%" y2="240"></line>
+
+                    <!-- Links to About, Volunteer, Table, Feedback, Sitemap, and Profile sections -->
+                    <a href="team.html">
+                        <line class="line-site-map" x1="10%" y1="238" x2="10%" y2="320"></line> <!-- Vertical line for About -->
+                        <rect class="rectangle-site-map" x="5%" y="280" rx="10" ry="10" width="10%" height="50"></rect> <!-- Rectangle for About -->
+                        <text class="text-site-map" x="10%" y="305" text-anchor="middle"> About </text> <!-- Text for About -->
+                    </a>
+                    <a href="volunteer.html">
+                        <line class="line-site-map" x1="25%" y1="238" x2="25%" y2="320"></line> <!-- Vertical line for Volunteer -->
+                        <rect class="rectangle-site-map" x="20%" y="280" rx="10" ry="10" width="10%" height="50"></rect> <!-- Rectangle for Volunteer -->
+                        <text class="text-site-map" x="25%" y="305" text-anchor="middle"> Volunteer </text> <!-- Text for Volunteer -->
+                    </a>
+                    <a href="table.html">
+                        <line class="line-site-map" x1="40%" y1="238" x2="40%" y2="320"></line> <!-- Vertical line for Table -->
+                        <rect class="rectangle-site-map" x="35%" y="280" rx="10" ry="10" width="10%" height="50"></rect> <!-- Rectangle for Table -->
+                        <text class="text-site-map" x="40%" y="305" text-anchor="middle"> Table </text> <!-- Text for Table -->
+                    </a>
+                    <a href="feedback.html">
+                        <line class="line-site-map" x1="55%" y1="238" x2="55%" y2="320"></line> <!-- Vertical line for Feedback -->
+                        <rect class="rectangle-site-map" x="50%" y="280" rx="10" ry="10" width="10%" height="50"></rect> <!-- Rectangle for Feedback -->
+                        <text class="text-site-map" x="55%" y="305" text-anchor="middle"> FEEDBACK </text> <!-- Text for Feedback -->
+                    </a>
+                    <a href="sitemap.html">
+                        <line class="line-site-map" x1="70%" y1="238" x2="70%" y2="320"></line> <!-- Vertical line for Sitemap -->
+                        <rect class="rectangle-site-map" x="65%" y="280" rx="10" ry="10" width="10%" height="50"></rect> <!-- Rectangle for Sitemap -->
+                        <text class="text-site-map" x="70%" y="305" text-anchor="middle"> Sitemap </text> <!-- Text for Sitemap -->
+                    </a>
+                    <a href="profile.html">
+                        <line class="line-site-map" x1="85%" y1="238" x2="85%" y2="320"></line> <!-- Vertical line for Profile -->
+                        <rect class="rectangle-site-map" x="80%" y="280" rx="10" ry="10" width="10%" height="50"></rect> <!-- Rectangle for Profile -->
+                        <text class="text-site-map" x="85%" y="305" text-anchor="middle"> Profile </text> <!-- Text for Profile -->
+                    </a>
+                </svg>
+            </div>
+        </section>
+
+        <footer style="padding:20px 20px; background-color: rgb(25, 31, 38);">
+            <!-- Footer with navigation and team information -->
+            <div class="footerGrid">
+                <ul style="margin-right: auto;">
+                    <li id="activeFooter"> <a href="#top">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                </ul>
+
+                <ul style="margin:0 auto;">
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+
+                <ul style="margin:0 auto;">
+                    <li><a href="">Our Team :</a></li>
+                    <li><a href="pageEditor_ST1.html">Nadil</a></li>
+                    <li><a href="pageEditor_ST2.html">Thisandu</a></li>
+                    <li><a href="pageEditor_ST3.html">Oneli</a></li>
+                    <li><a href="pageEditor_ST4.html">Ibrahim</a></li>
+                </ul>
+
+                <div style="padding-top: 20px; margin-left: auto;">
+                    <a href="#top"><img src="images/logowhite.png" alt="logo" width="120" height="30"></a>
+                </div>
+            </div>
+
+            <div class="copyrights">
+                <img src="images/copyright.png" width="20" alt="Copyright symbol"> <!-- Copyright icon -->
+                <p>Copyrignts. All rights reserved. Created and edited by <a href="url" style="text-decoration: underline;">Ibrahim</a></p> <!-- Copyright text -->
+                <p style="margin-left: auto;">Last modified : 3/6/2025</p> <!-- Last modified date -->
+            </div>
+        </footer>   
+    </main>
+</body>
+</html>

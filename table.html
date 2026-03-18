@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Oceara</title>
+        <link rel="icon" type="image/png" href="images/dolphin.png"> <!-- Favicon -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive viewport settings -->
+        <link rel="stylesheet" href="style.css"> <!-- Link to global styles -->
+        <link rel="stylesheet" href="table.css"> <!-- Link to table specific styles -->
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <!-- Navigation links -->
+                    <li id="exclude"><a href="home.html"><img src="images/logowhite.png" alt="logo" width="90" height="25"></a></li>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li id="active"><a href="#top">Table</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="top">
+            <!-- Video background -->
+            <div class="video-background">
+                <video autoplay muted loop id="background-video">
+                    <source src="videos/backVid.mp4" type="video/mp4"> <!-- Background video source -->
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <!-- Page content starts here -->
+            <br><br><br><br>
+
+            <div class="tableContainer">
+                <table style="width:100%">
+                    <!-- Table header with title and logo -->
+                    <tr>
+                        <th><img src="images/logo.png" alt="oceara" width="100" height="30"></th>
+                        <th colspan="7" style="font-size: 25px;">Marine Life Diagnosis: A Comparative Analysis of Major Countries</th>
+                    </tr>
+                    
+                    <!-- Table column headers -->
+                    <tr>
+                        <th>Countries</th>
+                        <th>Flags</th>
+                        <th>Marine Biodiversity</th>
+                        <th>Conservation Efforts</th>
+                        <th>Pollution Levels</th>
+                        <th style="width: 10%;">Overfishing & Sustainability</th>
+                        <th style="width: 10%;">Research & Innovation</th>
+                        <th style="width: 10%;">Strong Marine Protection Policies?</th>
+                    </tr>
+
+                    <!-- Data rows for different countries -->
+                    <tr>
+                        <td><p class="country">USA</p></td>
+                        <td><img class="bars" alt="country flag" src="images/USA.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/moderate.png"></td>
+                        <td>Struggles with overfishing despite regulations</td>
+                        <td>Advanced marine research & tech</td>
+                        <td><img src="images/tick.png" class="boolean" alt="tick"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="country">Australia</td>
+                        <td><img class="bars" alt="country flag" src="images/australia.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/moderate.png"></td>
+                        <td>Well-regulated fisheries</td>
+                        <td>Cutting-edge research & reef restoration</td>
+                        <td><img src="images/tick.png" class="boolean" alt="tick"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="country">Japan</td>
+                        <td><img class="bars" alt="country flag" src="images/japan.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/moderate.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td>Overfishing issues (whaling, tuna depletion)</td>
+                        <td>Rising temperatures affecting fisheries</td>
+                        <td><img src="images/cross.png" class="boolean" alt="cross"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="country">Brazil</td>
+                        <td><img class="bars" alt="country flags" src="images/brazil.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/moderate.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/weak.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td>Overfishing of certain species</td>
+                        <td>Developing marine research programs</td>
+                        <td><img src="images/cross.png" class="boolean" alt="cross"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="country">India</td>
+                        <td><img class="bars" alt="countryflags" src="images/india.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/weak.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td>Overfishing & bycatch problems.</td>
+                        <td>Growing marine research sector.</td>
+                        <td><img src="images/cross.png" class="boolean" alt="cross"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="country">China</td>
+                        <td><img class="bars" alt="countryflags" src="images/china.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/moderate.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/weak.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td>Largest fishing nation, overfishing issues. </td>
+                        <td>Strong in aquaculture & fisheries research.</td>
+                        <td><img src="images/tick.png" class="boolean" alt="cross"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="country">Canada</td>
+                        <td><img class="bars" alt="countryflags" src="images/canada.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/moderate.png"></td>
+                        <td>Sustainable fisheries but some concerns.</td>
+                        <td>Leading in ocean research & conservation</td>
+                        <td><img src="images/tick.png" class="boolean" alt="cross"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="country">Indonesia</td>
+                        <td><img class="bars" alt="countryflags" src="images/indonesia.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/moderate.png"></td>
+                        <td><img class="bars" alt="sensitivity bars" src="images/high.png"></td>
+                        <td>Illegal fishing & coral destruction</td>
+                        <td>Growing marine conservation efforts</td>
+                        <td><img src="images/cross.png" class="boolean" alt="cross"></td>
+                    </tr>
+                </table>
+            </div> <br>     
+        </main>        
+
+        <footer style="padding:20px 20px; background-color: rgb(25, 31, 38);">
+            <div class="footerGrid">
+
+                <!-- Footer navigation -->
+                <ul style="margin-right: auto;">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li id="activeFooter"><a href="#top">Table</a></li>
+                </ul>
+
+                <ul style="margin:0 auto;">
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="Profile.html">Profile</a></li>
+                </ul>
+
+                <ul style="margin:0 auto;">
+                    <li><a href="team.html">Our Team :</a></li>
+                    <li><a href="pageEditor_ST1.html">Nadil</a></li>
+                    <li><a href="pageEditor_ST2.html">Thisandu</a></li>
+                    <li><a href="pageEditor_ST3.html">Oneli</a></li>
+                    <li><a href="pageEditor_ST4.html">Ibrahim</a></li>
+                </ul>
+
+                <div style="padding-top: 20px; margin-left: auto;"><a href="#top"><img src="images/logowhite.png" alt="logo" width="120" height="30"></a>
+                </div>
+            </div>
+
+            <div class="copyrights">
+                <img src="images/copyright.png" width="20" alt="copyright">
+                <p style="margin: 0;">Copyrignts. All rights reserved. Created and edited by <a href="pageEditor_ST2.html" style="text-decoration: underline;">Thisandu Gunathilake</a></p>
+                <p style="margin-left: auto;">Last modified : 09/03/2025</p>
+            </div>
+        </footer>   
+    </body>
+</html>

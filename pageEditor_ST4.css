@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+/* Imports the 'Roboto' font from Google Fonts with weights 400 (regular) and 700 (bold) */
+
+body {
+  background-color: rgb(224, 245, 250); /* Sets the background color */
+  min-width: 1050px; /* Ensures a minimum width to prevent layout breaking */
+  font-family: Arial, sans-serif; /* Sets the default font for the page */
+  margin: 0; /* Removes default margin */
+  padding: 0; /* Removes default padding */
+}
+
+nav {
+  top: 0;
+  position: fixed; /* Fixes the navigation bar at the top */
+  width: 100%; /* Ensures it spans the full width of the page */
+  background-color: white; /* Sets a white background */
+  z-index: 1000; /* Ensures the navigation stays above other elements */
+}
+
+header ul {
+  list-style-type: none; /* Removes default bullet points */
+  display: flex; /* Uses flexbox for alignment */
+  justify-content: end; /* Aligns items to the right */
+  flex-wrap: wrap; /* Allows wrapping if needed */
+  align-items: center; /* Centers items vertically */
+}
+
+header li {
+  padding: 10px 15px; /* Adds padding around list items */
+  margin: 0 5px; /* Adds spacing between list items */
+}
+
+header li:first-child {
+  margin-right: auto; /* Pushes the first item (usually logo) to the left */
+}
+
+header li:hover:not(#exclude, #active) {
+  box-shadow: inset 0 0 0 2px rgb(91,86,76); /* Adds an inset border on hover */
+  border-radius: 17px; /* Rounds the corners of the item */
+}
+
+header a {
+  text-decoration: none; /* Removes underline from links */
+  color: rgb(91,86,76); /* Sets the text color */
+  font-weight: bold; /* Makes the text bold */
+  font-size: 17px; /* Sets font size */
+}
+
+header a:hover {
+  color: rgb(50,78,237); /* Changes link color on hover */
+}
+
+header #active {
+  color: rgb(50,78,237); /* Highlights the active page */
+  font-weight: bold; /* Makes the text bold */
+  border-bottom: 3px solid rgb(50,78,237); /* Adds a bottom border for emphasis */
+}
+
+.container {
+  display: flex; /* Uses flexbox for layout */
+  flex-direction: row-reverse; /* Reverses the order of elements */
+  max-width: 1200px; /* Sets a max width for content */
+  margin: 0 auto; /* Centers the container */
+  padding: 20px; /* Adds padding inside the container */
+}
+
+main {
+  flex: 3; /* Gives the main content more space compared to the sidebar */
+}
+
+aside {
+  flex: 1; /* Assigns less space to the sidebar */
+  background-color: #f4f4f4; /* Sets a light grey background */
+  padding: 15px; /* Adds padding inside the sidebar */
+  border: 1px solid #ddd; /* Adds a border for separation */
+  margin-right: 20px; /* Adds spacing between the sidebar and main content */
+}
+
+main section {
+  margin-bottom: 20px; /* Adds space below each section */
+  padding: 15px; /* Adds padding inside sections */
+  border: 1px solid #ddd; /* Adds a border around sections */
+  background-color: white; /* Sets the background color to white */
+}
+
+.ref li {
+  list-style: none; /* Removes bullet points from list items */
+  padding-bottom: 9px; /* Adds spacing between list items */
+}
+
+aside a {
+  text-decoration: none; /* Removes underlines from sidebar links */
+}
+
+aside li {
+  padding-bottom: 4px; /* Adds spacing between sidebar list items */
+}
+
+.stud {
+  text-align: center; /* Centers text horizontally */
+  line-height: 0; /* Adjusts line height for compact spacing */
+  background-color: #cbccc2ef; /* Sets a background color */
+  color: white; /* Sets text color */
+}
+
+.top {
+  position: fixed; /* Fixes the element position */
+  bottom: 5%; /* Positions it 5% from the bottom */
+  right: 5%; /* Positions it 5% from the right */
+}
+
+.top a {
+  padding: 10px 20px; /* Adds padding for a button-like appearance */
+  background-color: #007bff; /* Sets button background color */
+  color: white; /* Sets button text color */
+  text-decoration: none; /* Removes underline */
+  border-radius: 20px; /* Rounds the button corners */
+  font-size: 12px; /* Sets the font size */
+  font-weight: bold; /* Makes the text bold */
+}
+
+.top a:hover {
+  background-color: #0056b3; /* Darkens the button color on hover */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow effect */
+}
+
+/* img {
+  width: 90%;
+} */
+/* This section is commented out. If uncommented, it would set image width to 90% */
+
+.footerGrid {
+  background-color: rgb(25, 31, 38); /* Sets a dark background for the footer */
+  display: flex; /* Uses flexbox for layout */
+  margin-left: auto;
+  margin-right: auto;
+  border-bottom: 3px solid white; /* Adds a white border at the bottom */
+  padding: 20px 0; /* Adds vertical padding */
+}
+
+footer ul {
+  list-style-type: none; /* Removes bullet points from footer lists */
+}
+
+footer a {
+  text-decoration: none; /* Removes underlines from footer links */
+  color: white; /* Sets text color to white */
+}
+
+.copyrights {
+  display: flex; /* Uses flexbox for alignment */
+  color: white; /* Sets text color */
+  padding: 20px 20px 0 20px; /* Adds padding inside the copyright section */
+}
+
+#activeFooter {
+  text-decoration: underline; /* Underlines the active footer link */
+  text-decoration-color: white; /* Sets underline color to white */
+}
+
+footer a:hover {
+  color: aqua; /* Changes link color to aqua on hover */
+}
+
+#activeFooter:hover {
+  text-decoration: underline; /* Keeps the underline on hover */
+  text-decoration-color: aqua; /* Changes underline color to aqua on hover */
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Oceara</title>
+        <link rel="icon" type="images/logo.png" href="images/dolphin.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-image: url(images/team1.jpg); 
+                background-repeat: no-repeat;
+                background-size: cover;
+                text-align: center;
+                
+                
+            }
+            
+            
+            .team-container {
+                display: flex;
+                justify-content:center;
+                gap: 50px;
+                padding: 50px;
+                flex-wrap: wrap;
+                padding-bottom: 100px;
+            }
+            .team-member {
+                position: relative;
+                width: 220px;
+                overflow: hidden;
+                border-radius: 15px;
+                transition: transform 0.3s ease-in-out;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                background-color: white;
+                
+            }
+            .team-member:hover {
+                transform: scale(1.1);
+                box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+            }
+            .team-member img {
+                width: 100%;
+                border-radius: 15px 15px 0 0;
+                transition: opacity 0.3s ease-in-out;
+            }
+            .team-member:hover img {
+                opacity: 0.6;
+            }
+            .details {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background: rgba(25, 118, 210, 0.9);
+                color: white;
+                transform: translateY(100%);
+                transition: transform 0.3s ease-in-out;
+                height: 200px;
+                
+            }
+            .team-member:hover .details {
+                transform: translateY(0);
+            }
+
+            h1{color:white;}
+
+            
+            
+            
+           
+        </style>
+    </head>
+
+    <body  >
+        <header>
+            <nav>
+                <ul>
+                    <li id="exclude"><a href="home.html"><img src="images/logowhite.png" alt="logo" width="90" height="25"></a></li>
+                    <li><a href="home.html">Home</a></li>
+                    <li id="active"><a href="#top">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="top">
+            <section>
+                <div style="padding-top: 90px;"></div><!--stopping the overlap made by the navbar-->
+
+                <div >
+
+    
+
+        <br><br>
+    
+        <h1>Meet Our Team</h1>
+        
+        
+                
+    
+    
+            <section class="team-container">
+                <div class="team-member" tabindex="0" style="background-image: url('images/nadil2.jpg'); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                    <div class="details">
+                        <h2>Nadil Savanjith</h2><br>
+                        <p>Role: Student 1 (Team Leader)                    </p>
+                        <p>Tasks: splash screen <br> volunteer page <br> content page3 (Deep-Sea Mysteries)</p>
+                    </div>
+                </div>
+                <div class="team-member" tabindex="0" style="background-image: url('images/thisandu2.png'); background-repeat: no-repeat; background-size: cover; background-position: center;" >
+                    <div class="details">
+                        <h2>Thisandu Gunathilake</h2>
+                        <p>Role: Student 2</p>
+                        <p>Tasks:Home page, template, navigation bar <br> content page4 (Pollution Caused by Humans)</p>
+                    </div>
+                </div>
+                <div class="team-member" tabindex="0" style="background-image: url('images/oneli.jpg'); background-repeat: no-repeat; background-size:contain; background-position: center;">
+                    <div class="details">
+                        <h2>Oneli vilara</h2><br>
+                        <p>Role: Student 3</p>
+                        <p>Tasks: Feedback <br> About us <br> Content page1 ( Introduction to Marine Life)</p>
+                    </div>
+                </div>
+                <div class="team-member" tabindex="0" >
+                    <img src="images/ibrahim.jpg" alt="Ibrahim"> 
+                    <div class="details">
+                        <h2>Ibrahim Sharaff</h2><br>
+                        <p>Role: Student 4</p>
+                        <p>Tasks: Site map <br> user profile <br> content page2 (Coral Reefs: The Underwater Cities)</p>
+                    </div>
+                </div>
+            </section>
+    
+    
+                </div>
+            </section>
+
+
+        <footer style="padding:20px 20px; background-color: rgb(25, 31, 38);">
+        <div class="footerGrid">
+
+            <ul style="margin-right: auto;">
+                <li><a href="home.html">Home</a></li>
+                <li id="activeFooter"><a href="top">About</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="table.html">Table</a></li>
+            </ul>
+
+            <ul style="margin:0 auto;">
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="sitemap.html">Site map</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+
+            <ul style="margin:0 auto;">
+                <li><a href="team.html">Our Team :</a></li>
+                <li><a href="pageEditor_ST1.html">Nadil</a></li>
+                <li><a href="pageEditor_ST2.html">Thisandu</a></li>
+                <li><a href="pageEditor_ST3.html">Oneli</a></li>
+                <li><a href="pageEditor_ST4.html">Ibrahim</a></li>
+            </ul>
+
+            <div style="padding-top: 20px; margin-left: auto;"><a href="#top"><img src="images/logowhite.png" alt="logo" width="120" height="30"></a>
+            </div>
+        </div>
+
+        <div class="copyrights">
+            <img src="images/copyright.png" width="20" alt="copyright">
+            <p>Copyrignts. All rights reserved. Created and edited by <a href="pageEditor_ST3.html" style="text-decoration: underline;">Oneli Vilara</a></p>
+            <p style="margin-left: auto;">Last modified : 09/03/2025</p>
+        </div>
+        </footer>   
+    </main>
+    </body>
+</html>

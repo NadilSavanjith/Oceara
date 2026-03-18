@@ -1,0 +1,151 @@
+body {
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+    font-family: Arial, sans-serif;
+    
+}
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+#background-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit:cover; 
+    transform: translate(-50%, -50%);
+}
+
+.quickAccess{
+    top: 60px;
+    position: fixed;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(90px);
+    z-index: 1000;
+    
+}
+
+.quickAccess ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.quickAccess li{
+    padding: 15px 15px;
+    margin: 0 5px
+    
+}
+
+.quickAccess a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);                
+    font-weight: bold;
+    font-size: 17px;
+    
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    padding-top: 100px;
+    gap: 10px;
+    /* background: linear-gradient(to right, #005b9a, #0080ff); */
+    overflow-y: auto;
+}
+
+.box {
+    width: 80%;
+    height: 150px;
+    /* background-color: lightgray; */
+    border-radius: 10px;
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.content {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s;
+    position: absolute;
+    bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    
+}
+.content p{
+    margin: 0 30px;
+    margin-bottom: 20px;
+}
+.title{
+    color: white;
+}
+
+/* Hover effect to expand the first box and adjust other elements */
+.box:hover {
+    height: 600px;
+}
+
+.box:hover .content {
+    opacity: 1;
+    visibility: visible;
+}
+.box:hover .title{
+    opacity: 1;
+    visibility: hidden;
+}
+
+.container:hover .box:not(:hover) {
+    height: 120px;
+    font-size: 18px;
+    visibility: 1s;
+}
+.back{
+    padding-left: 20px;
+    padding-top: 10px;
+    margin-top: 200;
+    margin-right: auto;
+}
+
+.back a{
+    text-decoration: none;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.back img{
+    width: 30px;
+    padding: 0 10px;
+}
+
+.back p{
+    padding-left: 5px; 
+    font-size: 20px;
+    color: black;
+}
+
+.back p:hover{
+    text-decoration: underline;
+}

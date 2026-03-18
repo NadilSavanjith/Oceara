@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Meta information -->
+        <meta charset="UTF-8">
+        <title>Oceara</title>
+        <link rel="icon" type="image/png" href="images/dolphin.jpg"> <!-- Favicon for the website -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive design meta tag -->
+        <link rel="stylesheet" href="content_ST4.css"> <!-- External CSS file -->
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> <!-- Google Fonts -->
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li id="exclude"><a href="#top"><img src="images/logo.png" alt="logo" width="90px" height="25px"></a></li>
+                    <!-- Navigation links to different sections of the website -->
+                    <li id="active"><a href="#top">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="top">
+            <section>
+                <div style="padding-top: 90px;"></div> <!-- Spacer to adjust layout -->
+                <div style="background-color: rgb(224, 245, 250); display: flex; margin-left: 5px;">
+                    <div style="width: 500px; min-width: 200px;">
+                        <!-- Back button linking to HomePage -->
+                        <div class="back"><a href="HomePage.html"><img src="images/previous.png" alt="previous"><p>Back</p></a></div>
+                        
+                        <!-- Contents section with navigation links -->
+                        <div class="contentLinks">
+                            <p style="color: rgb(37,81,162); font-size: 25px; font-weight: bold; margin-bottom: 10px;">Contents</p>
+                            <ol>
+                                <li><a href="#formation">Formation of Coral Reefs</a></li>
+                                <li><a href="#biodiversity">Biodiversity and Marine Life</a></li>
+                                <li><a href="#threats">Threats to Coral Reefs</a></li>
+                                <li><a href="#humanImpact">Human Impact and Conservation</a></li>
+                                <li><a href="#solutions">Preserving Coral Reefs for the Future</a></li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div style="margin-left: 30px; margin-right: 100px">
+                        <div>
+                            <div class="contentIntro">
+                                <!-- Introduction section -->
+                                <h1>Coral Reefs: The Underwater Cities</h1>
+                                <p>Coral reefs are among the most diverse ecosystems on Earth, often referred to as the "rainforests of the sea." 
+                                    They provide shelter for countless marine species and act as breeding grounds for many fish. Coral reefs are formed 
+                                    by colonies of tiny organisms called polyps, which secrete calcium carbonate to build their structures. These ecosystems 
+                                    thrive in warm, shallow waters but are highly sensitive to environmental changes. Rising ocean temperatures, pollution,
+                                     and destructive fishing practices threaten their survival.</p>
+                            </div>
+
+                            <div class="contentBlocks">
+                                <!-- Section: Formation of Coral Reefs -->
+                                <h2 id="formation">Formation of Coral Reefs</h2>
+                                <div class="blocks">
+                                    <p>Coral reefs are built by coral polyps, which form calcium carbonate skeletons over thousands of years.
+                                         They thrive in clear, shallow waters with abundant sunlight. There are three main types: fringing reefs, barrier 
+                                         reefs, and atolls, each developing under specific conditions.</p>
+                                    <img src="images/coral.png" alt="coral formation" width="400">
+                                </div>
+
+                                <!-- Section: Biodiversity and Marine Life -->
+                                <h2 id="biodiversity">Biodiversity and Marine Life</h2>
+                                <div class="blocks">
+                                    <img src="images/marine_life.jpg" alt="marine life" width="400">
+                                    <p>Coral reefs support an incredible variety of life, including fish, crustaceans, 
+                                        mollusks, and larger predators. They serve as nurseries for many fish species and provide habitats
+                                         for organisms that contribute to oceanic food chains.</p>
+                                </div>
+
+                                <!-- Section: Threats to Coral Reefs -->
+                                <h2 id="threats">Threats to Coral Reefs</h2>
+                                <div class="blocks">
+                                    <p>Coral reefs face threats from climate change, ocean acidification, overfishing, and pollution. Rising sea 
+                                        temperatures cause coral bleaching, where corals lose their symbiotic algae, leading to death and ecosystem collapse.</p>
+                                    <img src="images/threat.png" alt="coral bleaching" width="400">
+                                </div>
+
+                                <!-- Section: Human Impact and Conservation -->
+                                <h2 id="humanImpact">Human Impact and Conservation</h2>
+                                <div class="blocks">
+                                    <img src="images/fishpractice.jpg" alt="conservation efforts" width="400">
+                                    <p>Human activities, such as destructive fishing practices and coastal development, accelerate reef degradation.
+                                         Conservation strategies include marine protected areas, sustainable tourism, and coral reef restoration projects.</p>
+                                </div>
+
+                                <!-- Section: Preserving Coral Reefs for the Future -->
+                                <h2 id="solutions">Preserving Coral Reefs for the Future</h2>
+                                <div class="blocks">
+                                    <p>Preserving coral reefs requires reducing carbon emissions, implementing sustainable fishing practices, 
+                                        and raising public awareness. Coral farming and artificial reef structures help restore damaged ecosystems 
+                                        and promote reef regeneration.</p>
+                                    <img src="images/preserve.png" alt="coral restoration" width="400">
+                                </div>
+                            </div>
+                            
+                            <!-- Button to go back to the top -->
+                            <div style="display: flex; justify-content: center;">
+                                <a href="#top"><img src="images/arrow.png" alt="up arrow" width="30"></a>
+                                <p><a class="goUp" href="#top">Go up</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <!-- Footer section -->
+        <footer style="padding:20px 20px; background-color: rgb(25, 31, 38);">
+            <div class="footerGrid">
+                <!-- Footer Navigation Links -->
+                <ul style="margin-right: auto;">
+                    <li id="activeFooter"> <a href="#top">Home</a></li>
+                    <li><a href="team.html">About</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                </ul>
+
+                <!-- Additional Links in Footer -->
+                <ul style="margin:0 auto;">
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site map</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+
+                <!-- Team Information Section -->
+                <ul style="margin:0 auto;">
+                    <li><a href="">Our Team :</a></li>
+                    <li><a href="pageEditor_ST1.html">Nadil</a></li>
+                    <li><a href="pageEditor_ST2.html">Thisandu</a></li>
+                    <li><a href="pageEditor_ST3.html">Oneli</a></li>
+                    <li><a href="pageEditor_ST4.html">Ibrahim</a></li>
+                </ul>
+
+                <!-- Link to Scroll to Top -->
+                <div style="padding-top: 20px; margin-left: auto;">
+                    <a href="#top"><img src="images/logowhite.png" alt="logo" width="120" height="30"></a>
+                </div>
+            </div>
+            <div class="copyrights">
+                <!-- Copyright Information -->
+                <img src="images/copyright.png" width="20" alt="copyright symbol">  <!-- Copyright symbol -->
+                <p>Copyrights. All rights reserved. Created and edited by <a href="url" style="text-decoration: underline;">Ibrahim</a></p>
+                <p style="margin-left: auto;">Last modified : 3/5/2025</p>
+            </div>
+        </footer>   
+
+        </main>
+    </body>
+</html>
